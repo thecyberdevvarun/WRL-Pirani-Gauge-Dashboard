@@ -395,19 +395,17 @@ export default function ScanPanel({
         onChange={handleGaugeChange}
         onPaste={handleGaugePaste}
         placeholder={!serialValid ? "Locked" : "Scan or enter gauge ID"}
-        className={`w-full px-3 py-2 rounded border outline-none text-sm disabled:bg-slate-100 disabled:text-slate-400 disabled:cursor-not-allowed ${
-          serialValid && gaugeTouched && !gaugeValidation.ok
-            ? "border-red-400 focus:border-red-500"
-            : "focus:border-emerald-600"
-        }`}
+        className={`w-full px-3 py-2 rounded border outline-none text-sm disabled:bg-slate-100 disabled:text-slate-400 disabled:cursor-not-allowed ${serialValid && gaugeTouched && !gaugeValidation.ok
+          ? "border-red-400 focus:border-red-500"
+          : "focus:border-emerald-600"
+          }`}
       />
 
       <p
-        className={`text-xs mt-1 mb-3 min-h-4 ${
-          serialValid && gaugeTouched && !gaugeValidation.ok
-            ? "text-red-500"
-            : "text-transparent"
-        }`}
+        className={`text-xs mt-1 mb-3 min-h-4 ${serialValid && gaugeTouched && !gaugeValidation.ok
+          ? "text-red-500"
+          : "text-transparent"
+          }`}
       >
         {serialValid && gaugeTouched && !gaugeValidation.ok
           ? gaugeValidation.msg
